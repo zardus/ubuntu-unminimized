@@ -16,4 +16,4 @@ docker run -it zardus/ubuntu-unminimized:20.04
 docker run -it zardus/ubuntu-unminimized:jammy
 ```
 
-<!-- last-touched: 2026-11-01T10:26:18Z -->
+<!-- last-touched: 2026-12-01T21:00:34Z -->
